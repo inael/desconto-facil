@@ -27,7 +27,7 @@ export default function PrivacidadePage() {
         <p>Nosso site utiliza HTTPS para garantir a seguranca da conexao. Como nao armazenamos dados pessoais, o risco de vazamento de informacoes e minimo.</p>
 
         <h2>6. Contato</h2>
-        <p>Para duvidas sobre esta politica, entre em contato pelo email: contato@descontofacil.com.br</p>
+        <p>Para duvidas sobre esta politica, entre em contato pelo email: contato@desconto.itbooster.com.br</p>
       </div>
     </div>
   )

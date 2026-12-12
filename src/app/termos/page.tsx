@@ -33,7 +33,7 @@ export default function TermosPage() {
         <p>Reservamo-nos o direito de alterar estes termos a qualquer momento. As alteracoes entram em vigor imediatamente apos a publicacao no site.</p>
 
         <h2>8. Contato</h2>
-        <p>Para duvidas sobre estes termos: contato@descontofacil.com.br</p>
+        <p>Para duvidas sobre estes termos: contato@desconto.itbooster.com.br</p>
       </div>
     </div>
   )

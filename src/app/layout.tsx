@@ -6,7 +6,7 @@ import './globals.css'
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' })
 
-const SITE_URL = 'https://descontofacil.com.br'
+const SITE_URL = 'https://desconto.itbooster.com.br'
 
 export const viewport: Viewport = {
   width: 'device-width',

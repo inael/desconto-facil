@@ -3,4 +3,4 @@ Allow: /
 Disallow: /_next/
 Disallow: /api/
 
-Sitemap: https://descontofacil.com.br/sitemap.xml
+Sitemap: https://desconto.itbooster.com.br/sitemap.xml
