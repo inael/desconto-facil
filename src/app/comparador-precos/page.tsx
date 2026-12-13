@@ -64,10 +64,10 @@ export default function ComparadorPrecosPage() {
 
   return (
     <>
-      <section className="bg-gradient-to-r from-primary-600 to-primary-700 text-white py-10 px-4">
+      <section className="bg-gradient-to-b from-green-50/80 via-white to-white py-10 px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <h1 className="text-3xl font-bold mb-2">Comparador de Precos Online Gratis</h1>
-          <p className="text-primary-100">Compare precos por unidade e descubra qual produto e mais barato</p>
+          <h1 className="text-3xl font-extrabold text-gray-900 mb-3">Comparador de Precos Online Gratis</h1>
+          <p className="text-gray-500">Compare precos por unidade e descubra qual produto e mais barato</p>
         </div>
       </section>
 

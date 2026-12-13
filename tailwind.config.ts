@@ -21,6 +21,12 @@ const config: Config = {
           800: '#166534',
           900: '#14532d',
         },
+        accent: {
+          50: '#ecfdf5',
+          100: '#d1fae5',
+          500: '#10b981',
+          600: '#059669',
+        },
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],

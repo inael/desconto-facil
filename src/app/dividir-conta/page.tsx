@@ -18,15 +18,15 @@ export default function DividirContaPage() {
 
   return (
     <>
-      <section className="bg-gradient-to-r from-primary-600 to-primary-700 text-white py-10 px-4">
+      <section className="bg-gradient-to-b from-green-50/80 via-white to-white py-10 px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <h1 className="text-3xl font-bold mb-2">Dividir Conta Online Gratis</h1>
-          <p className="text-primary-100">Divida a conta do restaurante com amigos, com gorjeta inclusa</p>
+          <h1 className="text-3xl font-extrabold text-gray-900 mb-3">Dividir Conta Online Gratis</h1>
+          <p className="text-gray-500">Divida a conta do restaurante com amigos, com gorjeta inclusa</p>
         </div>
       </section>
 
       <div className="max-w-2xl mx-auto px-4 py-8">
-        <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
+        <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-lg">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
             <div>
               <label className="block text-sm font-medium text-gray-700 mb-1">Valor total (R$)</label>

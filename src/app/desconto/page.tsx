@@ -17,15 +17,15 @@ export default function DescontoPage() {
 
   return (
     <>
-      <section className="bg-gradient-to-r from-primary-600 to-primary-700 text-white py-10 px-4">
+      <section className="bg-gradient-to-b from-green-50/80 via-white to-white py-10 px-4">
         <div className="max-w-3xl mx-auto text-center">
-          <h1 className="text-3xl font-bold mb-2">Calculadora de Desconto Online Gratis</h1>
-          <p className="text-primary-100">Calcule o preco final com desconto em porcentagem ou reais</p>
+          <h1 className="text-3xl font-extrabold text-gray-900 mb-3">Calculadora de Desconto Online Gratis</h1>
+          <p className="text-gray-500">Calcule o preco final com desconto em porcentagem ou reais</p>
         </div>
       </section>
 
       <div className="max-w-2xl mx-auto px-4 py-8">
-        <div className="bg-white border border-gray-200 rounded-xl p-6 shadow-sm">
+        <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-lg">
           <div className="mb-4">
             <label className="block text-sm font-medium text-gray-700 mb-1">Preco original (R$)</label>
             <input type="number" value={preco} onChange={(e) => setPreco(e.target.value)} placeholder="100,00" className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-primary-500" />
