@@ -27,6 +27,7 @@ export const metadata: Metadata = {
   alternates: { canonical: SITE_URL, languages: { 'pt-BR': SITE_URL } },
   metadataBase: new URL(SITE_URL),
   appleWebApp: { capable: true, title: 'DescontoFacil', statusBarStyle: 'default' },
+  icons: { icon: '/favicon.svg' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
